@@ -1,6 +1,6 @@
 # Obstacle Avoidance Rover 🤖
 ![Rover side view](rover.jpg)
-![Rover top view](roverup.jpg)
+
 A 4-wheel Arduino rover that avoids obstacles and shows its status on an LCD.
 
 
