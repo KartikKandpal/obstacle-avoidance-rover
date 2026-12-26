@@ -14,6 +14,9 @@ A 4-wheel Arduino rover that avoids obstacles and shows its status on an LCD.
 - 4 motors, wheels and chassis
 - 3 Li-ion cells with battery holder
 
+## Chassis
+3D printed chassis. Model files are in the [3d-models](3d-models) folder.
+
 ## Wiring
 | Part | Arduino pin |
 |---|---|
