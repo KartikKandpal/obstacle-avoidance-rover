@@ -2,7 +2,6 @@
 
 A 4-wheel Arduino rover that avoids obstacles and shows its status on an LCD.
 
-![Obstacle avoidance rover](rover.jpg)
 
 > Code rebuilt after the original was lost.
 
