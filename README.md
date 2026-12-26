@@ -1,6 +1,8 @@
 # Obstacle Avoidance Rover 🤖
 
-A 4-wheel Arduino rover that detects obstacles and steers around them on its own.
+A 4-wheel Arduino rover that avoids obstacles and shows its status on an LCD.
+
+![Obstacle avoidance rover](rover.jpg)
 
 > Code rebuilt after the original was lost.
 
@@ -9,8 +11,9 @@ A 4-wheel Arduino rover that detects obstacles and steers around them on its own
 - L298N motor driver
 - HC-SR04 ultrasonic sensor
 - SG90 servo
+- 16x2 I2C LCD
 - 4 motors, wheels and chassis
-- 2 × 18650 cells
+- 3 Li-ion cells with battery holder
 
 ## Wiring
 | Part | Arduino pin |
@@ -19,16 +22,15 @@ A 4-wheel Arduino rover that detects obstacles and steers around them on its own
 | IN3, IN4, ENB (right motors) | 4, 2, 6 |
 | TRIG, ECHO | A0, A1 |
 | Servo signal | 11 |
-
-All grounds are connected together.
+| LCD SDA, SCL | A4, A5 |
 
 ## How it works
-1. The rover drives forward while the path is clear.
-2. If an obstacle is within 25 cm, it stops and reverses.
-3. The servo turns the sensor left and right.
-4. The rover turns towards the side with more space.
+1. Drives forward while the path is clear.
+2. Stops and reverses when an obstacle is within 25 cm.
+3. Scans left and right using the servo.
+4. Turns towards the side with more space.
+5. Shows status and distance on the LCD.
 
 ## Future upgrades
 - Replace `delay()` with `millis()`
-- Filter sensor readings
 - Add wheel encoders and PID control
